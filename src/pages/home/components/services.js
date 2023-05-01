@@ -14,8 +14,8 @@ function Service() {
                 <container>
                 <h2>Lets Discover</h2>
                 <h1>Know More About What We Offer</h1>
-                <p>D-Golden tours has mandate and that is make our guests happy and have an adventure of a lifetime...</p>
-                <a href="/all-tours">Learn More </a>
+                <p>Take a look at Belize’s breathtaking scenery. Hike the majestic Maya Mountains, tube down Belize’s rivers, explore hidden caves, or glide through the jungle canopy; all through the lens of our past guests....</p>
+                <a href="/all-tours">About Us </a>
                 </container>
                 </div>
                 <div className="col-sm-3 col-md-6 col-lg-3 fourth"></div>
@@ -23,8 +23,8 @@ function Service() {
                     <container>
                     <h2>Memories</h2>
                 <h1>Adventure & Exciting Tours</h1>
-                <p>Need a Ride? D-Golden tours offers charters starting as low as 25 USD to various destinations of choice...</p>
-                <a href="/charter-tours">Learn More </a>
+                <p>At Upside Down Tours, we specialize in outstanding inland adventures that range from mellow sightseeing, birding, and archaeological tours to hard-core adventure expeditions in the Cayo District and within the Maya Mountains of Belize....</p>
+                <a href="/charter-tours">View Tours </a>
                     </container>
                     </div>
                 
@@ -35,7 +35,7 @@ function Service() {
                     <container>
                     <h2>Shuttle Me</h2>
                 <h1>Pickup & Drop Off Wherever You Are</h1>
-                         <p>Check out our store while you are in Hopkins.  Gaurenteed friendly service.  Our store is full of crafts and artwork from local artists and...</p>
+                         <p>One of the biggest conveniences offered is the ability to provide pickup and drop-off wherever you are. Whether you're at the airport, a hotel, or any other location, we can arrange to pick you up and take you to your destination...</p>
                          <a href="/gift-shop">Learn More </a>
                     </container>
                     
@@ -46,7 +46,7 @@ function Service() {
                     <container>
                     <h2>Quality Service</h2>
                 <h1>Friendly & Experienced Guides</h1>
-                         <p>Our experienced guides are full of local knowledge that has been handed down through generations and are ready to share this with you...</p>
+                         <p>Our Tour Guides can make the difference when exploring a new destination. They bring their extensive knowledge of the local history, culture, and hidden gems to create a personalized and memorable experience for You....</p>
                          <a href="/about-us">Learn More </a>
                     </container>
                     </div>
