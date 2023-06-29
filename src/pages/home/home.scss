@@ -712,3 +712,42 @@
 }
 
 }
+
+
+//mobile responsiveness
+@media(max-width: 438px){
+  .about-main {
+    margin-top: 60px;
+    height: 767px;
+}
+.about-main .about-content p {
+  color: #fff;
+  font-size: 18px;
+}
+.packages-main .package-content .row .col-sm-8 .row .col-sm-6 .package-content h1 {
+
+  font-size: 30px;
+}
+}
+
+@media(max-width: 575px){
+.tours .card .card-body .overlay a.btn.btn-primary {
+  margin-top: 62%;
+}
+.eapp-slider-slide-inner.jsx-666024104 {
+  left: 50%;
+  top: 32%!important;
+  text-align: center;
+  justify-content: center;
+}
+}
+
+@media(max-width: 343px){
+  .packages-main .package-content .row .col-sm-8 .row .col-sm-6 .package-content h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+.packages-main .package-content .row .col-sm-8 .row .col-sm-6 .package-content {
+  top: 2%;
+}
+  }
