@@ -1,5 +1,9 @@
 .main-content{
   margin-top: -105px;
+
+  @media(max-width: 991px){
+    margin-top: 0;
+  }
 }
 
 .tours{
@@ -7,6 +11,7 @@
   max-width: 1500px;
   margin: 0 auto;
   .row{
+    margin: 0;
     position: relative;
     #border-hero-top{
       left: -25px;
@@ -20,6 +25,9 @@
         border-width: 2px 0px 0px 2px;
         border-color:rgb(229, 184, 28);
       }
+      @media(max-width: 575px){
+        display: none;
+      }
     }
     #border-hero-bottom{
       right: -25px;
@@ -32,6 +40,9 @@
         border-style: solid;
         border-width: 0px 2px 2px 0px;
         border-color:rgb(229, 184, 28);
+      }
+      @media(max-width: 575px){
+        display: none;
       }
     }
     .col-sm-3{
@@ -59,6 +70,24 @@
           color: #fff;
           font-size: 17px;
           font-family: "Belleza", sans-serif;
+          a{
+            padding: 10px;
+            background-color: rgb(229, 184, 25);
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+            display: block;
+            margin-top: 20px;
+            width: -webkit-max-content;
+            width: max-content;
+            font-family: inherit;
+            font-weight: 100;
+            font-size: 16px;
+            transition: all 0.5s;
+            &:hover{
+              background-color: #fff;
+              color: #e5b81c;
+            }
+          }
         }
       }
     }
@@ -67,7 +96,9 @@
     }
   }
     .cards-wrapper {
+      @media(min-width: 576px){
         display: flex;
+      }
         justify-content: normal;
         position: relative;
         a{
@@ -77,9 +108,11 @@
         }
       }
       .card img {
-        max-width: 100%;
+        @media(min-width: 576px){
+        max-width: 383px!important;
+        }
         max-height: 100%;
-        width: 415px;
+       
       }
       .carousel-control-prev,
       .carousel-control-next {
@@ -89,6 +122,17 @@
         border-radius: 50%;
         top: 50%;
         transform: translateY(-50%);
+        @media(max-width: 575px){
+          top: -4%!important;
+        }
+      }
+      @media(max-width: 575px){
+            .carousel-control-prev{
+                left: 60%!important;
+            }
+            .carousel-control-next {
+                right: 24%!important;
+            }
       }
       .card {
         margin: 0;
@@ -146,6 +190,9 @@
             text-transform: uppercase;
             color: #fff;
             z-index: 9;
+            @media(max-width: 575px){
+              font-size: 20px!important;
+            }
           }
           .overlay{
             position: absolute;
@@ -181,7 +228,9 @@
         padding: 0em;
         .gatsby-image-wrapper img {
           bottom: 0;
+          @media(min-width: 576px){
           height: 406px;
+          }
       
       }
     }
@@ -218,6 +267,11 @@
   background-attachment: fixed;
   height: 600px;
   position: relative;
+  padding: 10px;
+  @media(max-width: 576px){
+    margin-top: 60px;
+    height: 728px;
+  }
 
   .about-content{
     z-index: 99999;
@@ -225,6 +279,9 @@
     max-width: 1500px;
     margin: 0 auto;
     padding-top: 80px;
+    @media(max-width: 576px){
+      padding-top: 40px;
+    }
     p{
       color: #fff;
     font-size: 20px;
@@ -322,6 +379,33 @@
   .package-content{
     max-width: 1500px;
     margin: 0 auto;
+   .row.mobile{
+    display: none;
+   }
+   @media(max-width: 575px){
+    .row.mobile{
+      display: block!important;
+     }
+     .row.desktop{
+      display: none!important;
+     }
+   }
+   
+   .row.mobile{
+    .col-sm-4{
+      margin-bottom: 50px;
+      h1{
+        margin-bottom: 1rem;
+      }
+    }
+    .col-sm-8{
+      .row{
+        .col-sm-6{
+            margin: 0px;
+        }
+      }
+    }
+  }  
 
     .row{
       .col-sm-8{
@@ -341,14 +425,14 @@
             }
           }
             background-color: #fff;
-            padding-top: 10px;
+            padding-top: 15px;
             margin: 10px;
             position: relative;
             @media (min-width: 576px){
 
-                -ms-flex: 0 0 48%;
-                flex: 0 0 48%;
-                max-width: 48%;
+                -ms-flex: 0 0 47%;
+                flex: 0 0 47%;
+                max-width: 47%;
             }
             .package-content{
               position: absolute;
@@ -358,6 +442,9 @@
               top: 40%;
               padding: 30px;
               z-index: 10;
+              @media(max-width: 576px){
+                top: 10%;
+              }
               h1{
                 font-family: "Tenor Sans", sans-serif;
                 text-transform: uppercase;
@@ -415,6 +502,10 @@
     background-position-y: calc( var(--bg-y-offset) * 0.35 );
     position: relative;
     border-top: 2px solid rgb(229, 184, 28);
+    @media(max-width: 576px){
+      padding-top: 50px;
+      padding-bottom: 50px;
+    }
     .content-main{
      // background-image: url("../../images/palm.webp");
       background-repeat: no-repeat;
@@ -453,6 +544,10 @@
           padding: 60px;
           text-align: left;
           background-color: #9f927f;
+          @media(max-width: 576px){
+            padding: 10px;
+            min-height: 380px;
+          }
      
           @media (min-width: 576px) and (max-width: 767px){
                 width: 50%;
@@ -478,6 +573,9 @@
               font-size: 40px;
               padding-top: 5px;
               padding-bottom: 20px;
+              @media(max-width: 576px){
+                font-size: 30px;
+              }
              
           }
           p{
@@ -560,13 +658,18 @@
 
 
 .reviews-main{
-
+  @media(max-width: 575px){
+    position: relative;
+    margin-top: 234%;
+  }
 
   .reviews-content{
     margin-top: 280px!important;
     max-width: 1500px;
     margin: 0 auto;
     padding-bottom: 80px;
+    padding-right: 10px;
+    padding-left: 10px;
     .row{
       .col-sm-6{
         h1{

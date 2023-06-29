@@ -69,6 +69,7 @@ header {
     @media(max-width: 768px){
     .navbar-light .navbar-brand {
         width: 35%;
+        top: -14px;
         .gatsby-image-wrapper{
            
                // width: 50%;
@@ -140,9 +141,16 @@ padding-bottom: 0px;
     }
     @media(max-width: 991px){
         background-color: #00111E;
+        padding-left: 10px;
+    padding-right: 10px;
         .navbar-light .navbar-toggler {
             color: #e5b81c;
             border-color: #e5b81c;
+            margin-left: auto;
+        }
+        .navbar {
+            padding-top: 10px;
+            padding-bottom: 10px;
         }
     }
     nav.navbar.navbar-expand-lg.navbar-light.bg-light {
@@ -232,7 +240,7 @@ padding-bottom: 0px;
        }
     }
 
-    @media(max-width: 1300px){
+    @media(max-width: 1220px){
       .navbar-light .navbar-nav .nav-link {
             color: #e5b81c;
             font-weight: bold;

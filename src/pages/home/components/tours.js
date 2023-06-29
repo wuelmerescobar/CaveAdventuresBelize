@@ -57,7 +57,7 @@ function Tours() {
                    </a>
                    <span class="second-line">
                    We specialize in top-quality inland adventures that range from mellow sightseeing, cave tubing, CAVE KAYAKING, birding, jungle, and archaeological tours to high-adventure caving and river expeditions.<br/>
-           
+                    <a href="">View All Tours</a>
                    </span>
                 </div>
             </div>
@@ -69,7 +69,7 @@ function Tours() {
                         {data.allGraphCmsTours .edges.map(({ node: country }) => (
                             <Link  to={`/${country.slug}`}>
                                 <div  key={country.id}>
-                                {country.tourStatus.includes("Featured")
+                                {country.tourStatus?.includes("Featured")
                                 ?
                                 <div class="card">
                                     
@@ -104,7 +104,42 @@ function Tours() {
                         {data.allGraphCmsTours .edges.map(({ node: country }) => (
                             <Link  to={`/${country.slug}`}>
                                 <div  key={country.id}>
-                                {country.tourStatus.includes("Normal")
+                                {country.tourStatus?.includes("Normal")
+                                ?
+                                <div class="card">
+                                    
+                                    <div class="card-body">
+                                    <div className="overlayMain">
+                                    <div className="overlay">
+                                    <a href="#" class="btn btn-primary">View Tour</a>
+                                    </div>
+                                    </div>
+                                    <GatsbyImage image={country.tourImage.galleryImage.gatsbyImageData}
+                                        quality={60}
+                                        formats={["auto", "webp", "avif", "png", "jpg"]}
+                                        alt={country.tourImage.imageAltText}
+                                    />
+
+                                    <div><h2>{country.tourTitle}</h2></div>
+                                    
+                                    </div>
+                                </div>
+                                 :
+                                  <></>
+                                 }
+                                 </div>
+                             </Link>
+                                 ))}
+
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                        <div class="cards-wrapper">
+                        {data.allGraphCmsTours .edges.map(({ node: country }) => (
+                            <Link  to={`/${country.slug}`}>
+                                <div  key={country.id}>
+                                {country.tourStatus?.includes("Regular")
                                 ?
                                 <div class="card">
                                     
