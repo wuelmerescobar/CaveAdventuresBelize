@@ -60,30 +60,29 @@ const Header = ({ siteTitle }) => (
         <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
       </li>
       
+      
       <li class="nav-item dropdown">
         <a class="nav-link dropdown-toggle" href="/all-tours" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
           Our Tours
         </a>
         <div class="dropdown-menu" aria-labelledby="navbarDropdown">
         <a class="dropdown-item" href="/all-tours">View All Tours</a>
-        <a class="dropdown-item" href="/fishing-tours-in-belize-with-dgoldentours">Fishing</a>
-        <a class="dropdown-item" href="/snorkeling-in-belize-with-dgolden-tours">Snorkeling</a>
-        <a class="dropdown-item" href="/bioluminescence-tours-in-belize-with-dgolden-tours">Bioluminescence</a>
-          <a class="dropdown-item" href="/birding-in-belize-with-dgolden-tous">Birding</a>
-        
-          <a class="dropdown-item" href="/jungle-atv-tours-in-belize-with-dgolden-tours">ATV Jungle Ride</a>
-          <a class="dropdown-item" href="/horseback-riding-in-belize-with-dgolden-tours">Horseback Riding</a>
-          <a class="dropdown-item" href="/mayflower-hike-and-bocawina-zipline-with-dgolden-tours">Zipline Tour</a>
-          <a class="dropdown-item" href="/botanical-garden-and-spice-farm-in-belize-with-dgolden-tours">Spice Farm Tour</a>
-          <a class="dropdown-item" href="/night-hike-in-belize-with-dgolden-tours">Night Hike</a>
+        <a class="dropdown-item" href="/cave-tubing-in-belize-with-upsidedown-tours/">Cave Tubing</a>
+        <a class="dropdown-item" href="/experience-cave-kayaking-in-belize-with-upsidedown-tours/">Cave Kayaking</a>
+        <a class="dropdown-item" href="/visit-the-crystal-cave-in-belize-with-upsidedown-tours/">Crystal Cave</a>
+          <a class="dropdown-item" href="/experience-river-kayaking-in-belize-with-upsidedown-tours/">River Kayaking</a>
+          <a class="dropdown-item" href="/cave-kayaking-and-jungle-overnight-in-belize-with-upsidedown-tours/">Jungle & Kayaking</a>
+          <a class="dropdown-item" href="/experience-birding-in-belize-with-upsidedown-tours/">Birding</a>
+          <a class="dropdown-item" href="/jungle-hike-full-day-hummingbird-highway-cayo-district/">Jungle Trek</a>
+          <a class="dropdown-item" href="/xunantunich-maya-ruins-and-cave-tubing-san-ignacio-town/">Xunantunich</a>
+          <a class="dropdown-item" href="/visit-caracol-maya-ruins-in-belize-with-upsidedown-tours/">Caracol</a>
+          
     
           
           
         </div>
       </li>
-      <li class="nav-item">
-        <a class="nav-link" href="/charter-tours">Charters</a>
-      </li>
+ 
       <li class="nav-item">
         <a class="nav-link" href="/about-us">About Us</a>
       </li>

@@ -35,10 +35,10 @@ function Footer() {
             <div className="col-sm-4">
                <div className="footer-content">
                         <h1>Quick Links</h1>
-                        <p><a href="">About Us</a></p>
-                        <p><a href="">Our Tours</a></p>
+                        <p><a href="/about-us">About Us</a></p>
+                        <p><a href="/all-tours">Our Tours</a></p>
                         <p><a href="">Combo Deals</a></p>
-                        <p><a href="">Contact Us</a></p>
+                        <p><a href="/contact-us">Contact Us</a></p>
                
                 </div>
             </div>
@@ -48,11 +48,11 @@ function Footer() {
                     <p>
                         TEL:
                     </p>
-                    <a href="tel:5016624618">+(501) 662-4618</a>
+                    <a href="tel:5016345385">+(501) 634-5385</a>
                     <p>
                         EMAIL:
                     </p>
-                    <a href="mailto:DGoldentours@gmail.com">info@upsidedowntours.com</a>
+                    <a href="mailto:info@upsidedowntours.com">info@upsidedowntours.com</a>
                     <p>
                         OFFICE HOURS:
                     </p>
