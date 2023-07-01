@@ -43,6 +43,16 @@ fragment ScheduledOperation on ScheduledOperation {
       locale
       stage
     }
+    ... on PageAboutUs {
+      remoteTypeName: __typename
+      remoteId: id
+      stage
+    }
+    ... on PageTours {
+      remoteTypeName: __typename
+      remoteId: id
+      stage
+    }
     ... on Tours {
       remoteTypeName: __typename
       remoteId: id

@@ -49,6 +49,14 @@ fragment Tours on Tours {
       text
     }
   }
+  policy {
+    ... on RichText {
+      raw
+      html
+      markdown
+      text
+    }
+  }
   tourImage {
     ... on GalleryImage {
       stage

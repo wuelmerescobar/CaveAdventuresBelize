@@ -382,7 +382,7 @@
    .row.mobile{
     display: none;
    }
-   @media(max-width: 575px){
+   @media(max-width: 767px){
     .row.mobile{
       display: block!important;
      }
@@ -750,4 +750,99 @@
 .packages-main .package-content .row .col-sm-8 .row .col-sm-6 .package-content {
   top: 2%;
 }
+  }
+
+  @media (min-width: 576px) and (max-width: 768px){
+    .packages-main .package-content .row .col-sm-4 {
+      -ms-flex: 0 0 100%;
+      flex: 0 0 100%;
+      max-width: 100%;
+      }
+
+      .packages-main .package-content .row .col-sm-8 {
+        -ms-flex: 0 0 100%;
+        flex: 0 0 100%;
+        max-width: 100%;
+        padding: 0;
+    }
+    .packages-main .package-content .row.mobile .col-sm-8 .row .col-sm-6 {
+      margin: 8px;
+      padding: 10px;
+  }
+  
+  .packages-main .package-content .row .col-sm-8 .row .col-sm-6 .package-content {
+    position: absolute;
+    left: 0;
+    right: 0;
+    width: 100%;
+    top: 4%;
+    padding-left: 20px;
+    padding-top: 10px;
+  }
+  .packages-main .package-content .row .col-sm-8 .row .col-sm-6 .package-content h1 {
+
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+    .about-main {
+      height: 705px;
+    }
+    .services {
+      text-align: center;
+      background-color: #fff;
+      padding-top: 50px;
+      padding-bottom: 50px;
+    }
+
+.col-sm-3 {
+    -webkit-box-flex: 0;
+    -ms-flex: 0 0 50%!important;
+    flex: 0 0 50%!important;
+    max-width: 50%!important;
+}
+
+.services .row .col-sm-3 {
+  min-height: 480px;
+  padding: 20px;
+  }
+  .services .row .col-sm-3 h1 {
+    color: #fff;
+    z-index: 9999;
+    font-family: Marcellus SC, serif;
+    margin-bottom: -14px;
+    font-size: 30px;
+  }
+    .tours .row .col-sm-3 {
+      -webkit-box-flex: 0;
+     -ms-flex: 0 0 100%!important;
+     flex: 0 0 100%!important;
+     max-width: 100%!important;
+    }
+    .tours .row .col-sm-9 {
+      -webkit-box-flex: 0;
+      -ms-flex: 0 0 100%!important;
+      flex: 0 0 100%!important;
+      max-width: 100%!important;
+    }
+    .tours .row #border-hero-bottom .bottom-content {
+      display: none;
+    }
+    .tours .card .card-body h2 {
+
+      font-size: 22px;
+    }
+}
+
+
+  .services.mobile{
+    display: none;
+  }
+  @media(max-width: 767px) and (min-width: 576px){
+    .services.mobile{
+      display: block!important;
+    }
+    .services.desktop{
+      display: none;
+    }
   }

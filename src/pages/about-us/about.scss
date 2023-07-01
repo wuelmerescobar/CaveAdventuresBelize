@@ -1,0 +1,99 @@
+@import "../../less/variables.scss";  
+
+.info-main{
+    margin: 0 auto;
+    max-width: 1400px;
+    margin-top: 40px;
+    padding-top: 40px;
+    p{
+        font-size: 17px;
+        color: #163029;
+        font-family: "Belleza";
+        font-weight: 400;
+        max-width: 100%;
+    }
+
+}
+
+.header-text{
+    h1{
+        color: #fff;
+        font-family: Qwitcher Grypen, cursive;
+        font-weight: 900 !important;
+        font-size: 137px;
+        max-width: 600px;
+        margin: 0 auto;
+    
+    }
+}
+
+.about {
+   @media(max-width: 992px){
+    margin-top: 0px;
+   }
+ 
+  
+}
+
+.about {
+    position: relative;
+   // margin-top: 28px;
+    text-align: center;
+    background-color: #fff;
+    padding-bottom: 40px;
+}
+.about .header-image {
+    position: relative;
+}
+.about .header-image .header-overlay {
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    top: 0;
+    left: 0;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4));
+    height: 100%;
+    transition: -webkit-transform 0.8s;
+    transition: transform 0.8s;
+    transition: transform 0.8s, -webkit-transform 0.8s;
+}
+.about .header-image img {
+    width: 100%;
+    margin-bottom: 0;
+}
+.about .header-image .header-text {
+    position: absolute;
+    left: 0;
+    z-index: 9;
+    width: 100%;
+    text-align: center;
+    bottom: 40px;
+    margin: 0 auto;
+}
+
+@media (min-width: 768px) and (max-width: 991px){
+    .about .header-image .header-text h1 {
+    font-size: 100px !important;
+}
+}
+@media (max-width: 767px){
+    .about .header-image .header-text h1 {
+    font-size: 60px !important;
+}
+}
+
+.about{
+    a{
+        background-color: #023047;
+        color: #fff;
+        display: block;
+        margin: 0 auto;
+        margin-top: 10px!important;
+        padding: 10px;
+        position: relative;
+        text-decoration: none;
+        width: -webkit-max-content;
+        width: max-content;
+        z-index: 9999;
+    }
+}

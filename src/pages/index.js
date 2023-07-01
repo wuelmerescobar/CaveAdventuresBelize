@@ -18,7 +18,7 @@ import Reviews from "./home/components/reviews"
 
 const IndexPage = () => (
   <Layout>
-    <Seo title="Home" />
+    <Seo title="Home | Upsidedown Tours" />
     <Hero/>
     <Tours/>
     <About/>

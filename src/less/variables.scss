@@ -1,3 +1,121 @@
 $main-bg: #0e1720;
 $secondary-bg: #ffb841;
 $home-bg: #01abff;
+
+
+
+/*General*/
+
+@mixin border-radius {
+	border-radius: 8px;
+}
+@mixin clip-path {
+	clip-path: inset(0 0 0 0 round 8px);
+
+}
+@mixin paragraph {
+    font-family: "Recoleta";
+    font-weight: 400;
+    font-display: block;
+	font-size: 18px;
+}
+
+
+/*Colors*/
+
+$science: #0072CE;
+$timber: #183028;
+$curious: #1FB3E5;
+$damask: #D28E55;
+$matisse: #041C2C;
+$pigeon: #C8D1E6;
+$charcoal: #252525;
+$paper: #ffffff;
+$bedrock: #000000;
+@mixin bluegradient-background { 
+	background: linear-gradient(180deg, $science 0%, $curious 100%);
+}
+@mixin bluegradient {
+	color: $science;
+	@include bluegradient-background;
+	-webkit-text-fill-color: transparent;
+  	-webkit-background-clip: text;
+}
+@mixin bluegradient-opacity { 
+	background: linear-gradient(180deg, #0072CE40 0%, #1FB3E540 100%);
+}
+
+
+
+/*Alignment from Parent div*/
+
+@mixin center {
+	display: flex;
+  	justify-content: center;
+  	align-items: center;
+}
+@mixin center-left {
+	display: flex;
+  	justify-content: left;
+  	align-items: center;
+}
+@mixin center-right {
+	display: inline-grid;
+  	justify-content: right;
+  	align-items: center;
+}
+@mixin top-center {
+	display: flex;
+    justify-content: center; 
+    align-items: flex-start; 
+}
+@mixin bottom-left {
+	display: flex;
+    justify-content: left;
+    align-items: flex-end;
+}
+@mixin bottom-center {
+	display: flex;
+    justify-content: center; 
+    align-items: flex-end;    
+    align-content: space-between;
+}
+
+
+/* Spacing */
+
+@mixin skinny-padding {
+	padding-left: 0;
+	padding-right: 0;
+}
+
+@mixin skinny-margin {
+	margin-left: 0;
+	margin-right: 0;
+}
+
+@mixin skinny-legend {
+	padding-left: 0;
+	padding-right: 0;
+	margin-left: 0;
+	margin-right: 0;
+}
+
+@mixin modest-padding {
+	padding-left: 15px;
+	padding-right: 15px;
+}
+
+@mixin modest-margin {
+	margin-left: 15px;
+	margin-right: 15px;
+}
+
+
+/* Image typical */
+
+@mixin image-typical {
+	background-repeat:no-repeat;
+	background-size: cover;
+	background-position: center;
+}

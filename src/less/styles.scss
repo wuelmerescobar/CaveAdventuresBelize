@@ -8,3 +8,61 @@
 .navbar-light .navbar-toggler-icon {
     background-image: url(../images/hamburger.png);
 }
+
+body{
+
+  
+    background-color: #fff;
+    position: relative;
+ 
+   
+}
+
+html {
+    -ms-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+    box-sizing: border-box;
+ 
+   
+    
+  
+ 
+   
+
+}
+body {
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    //overflow: unset!important;
+    word-wrap: break-word;
+    background-color: #fff!important;
+   
+   
+  
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    //overflow: hidden;
+    padding-right: 0!important;
+
+  
+}
+
+@media(max-width: 575px){
+    html, body {
+        margin: 0;
+        padding: 0;
+       overflow: hidden;
+        padding-right: 0!important;
+    
+      
+    }
+}
+.single-listing .row #left.col-sm-7 {
+    padding-right: 0;
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+}
