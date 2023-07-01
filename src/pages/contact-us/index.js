@@ -9,7 +9,7 @@ import "./contact.scss"
 
 import Contact from "./components/contact"
 
-const ContactUs = () => (
+const ContactUs = () => (           
   <Layout>
     <Seo title="Upsidedown Tours| Upsidedown Tours Contact Us " />
     <Contact/>
