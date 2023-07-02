@@ -55,7 +55,7 @@
 
     }
     .listings{
-       // margin-top: 40px;
+       margin-top: 40px;
        
         .listings-content{
             max-width: 1400px;
@@ -144,6 +144,9 @@
             .data-wrapper:hover #image-field img{
                 transform: scale(1.2);
             }
+            div#Tours\:cljjhfu5g0ftm0algmg0drbd5\:PUBLISHED, div#Tours\:cljjjw48j0gg70alghj9x5qea\:PUBLISHED{
+                display: none;
+            }
             .data-wrapper{
                     //background-color: $paper;
                     margin-right: 6px;
@@ -168,6 +171,7 @@
                         z-index: 99999999;
                     }
                     a{
+                        color: #0072ce;
                         
                         .item-box{
                             display: inline-block;

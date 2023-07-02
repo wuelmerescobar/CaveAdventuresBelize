@@ -72,7 +72,7 @@ function Service() {
                     <h2>Memories</h2>
                 <h1>Adventure & Exciting Tours</h1>
                 <p>At Upside Down Tours, we specialize in outstanding inland adventures that range from mellow sightseeing, birding, and archaeological tours to hard-core adventure expeditions in the Cayo District and within the Maya Mountains of Belize....</p>
-                <a href="/charter-tours">View Tours </a>
+                <a href="/all-tours">View Tours </a>
                     </container>
                     </div>
                     <div className="col-sm-3 col-md-6 col-lg-3 fourth"></div>
@@ -86,7 +86,7 @@ function Service() {
                     <h2>Shuttle Me</h2>
                 <h1>Pickup & Drop Off Wherever You Are</h1>
                          <p>One of the biggest conveniences offered is the ability to provide pickup and drop-off wherever you are. Whether you're at the airport, a hotel, or any other location, we can arrange to pick you up and take you to your destination...</p>
-                         <a href="/gift-shop">Learn More </a>
+                         <a href="/about-us">Learn More </a>
                     </container>
                     
                     </div>

@@ -108,7 +108,7 @@ function ToursList({data}) {
                 {data.allGraphCmsTours.edges.map(({ node: blockMap }) => ( 
                           
                         
-                        <div className="data-wrapper">
+                        <div className="data-wrapper" id={blockMap.id}>
                             <Link key={blockMap.slug} to={`/${blockMap.slug}`}>
                             <div className="item-box">
                                 <div id="image-field">
@@ -161,7 +161,7 @@ function ToursList({data}) {
                     <div className="featured-listings mobile">
                 {data.allGraphCmsTours.edges.map(({ node: blockMap }) => ( 
                          
-                        <div className="data-wrapper">
+                        <div className="data-wrapper" id={blockMap.id}>
                             <Link key={blockMap.slug} to={`/${blockMap.slug}`}>
                             <div className="item-box">
                             <ul class="mobile-content">

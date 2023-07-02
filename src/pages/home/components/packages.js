@@ -1,7 +1,7 @@
 import * as React from "react"
 import { StaticImage } from "gatsby-plugin-image"
-const rapelling = "../../../images/rapelling.jpg"
-const kayak = "../../../images/package-1.png"
+const rapelling = "../../../images/udt-package-1.png"
+const kayak = "../../../images/udt-combo.png"
 
 
 
@@ -21,11 +21,10 @@ function Package() {
                         <StaticImage src={rapelling} quality={60} formats={["auto", "webp", "avif"]} />
                           </div>
                             <div className="package-content">
-                                <h1>Dreaming Giant</h1>
+                                <h1>Rio on Pools & <br /> Caracol</h1>
                                 <span className="desc">
-                                This is a very rewarding tour set into the canyoneering scenery of black granite rocks. The 1.5-hour hike to get to the falls presents a bit of a challenge so it is not a tour for everybody but the rewarding feeling at the end of the day is guaranteed.
-                                </span> <br/>
-                                <a href="">
+                                When will you visit Belize again? If ancient Maya civilization is something that has grabbed your attention, we encourage you to make up your mind, see and feel Caracol – you won’t regret it – and plunge into...</span> <br/>
+                                <a href="/caracol-and-rio-n-pools-western-belize/">
                                     Book Now
                                 </a>
                             </div>
@@ -36,11 +35,10 @@ function Package() {
                         <StaticImage src={kayak} quality={60} formats={["auto", "webp", "avif"]} />
                         </div>
                         <div className="package-content">
-                                <h1>Cave Kayaking</h1>
+                                <h1>Cave Tubing &<br /> Xunantunich</h1>
                                 <span className="desc">
-                                This is a very rewarding tour set into the canyoneering scenery of black granite rocks. The 1.5-hour hike to get to the falls presents a bit of a challenge so it is not a tour for everybody but the rewarding feeling at the end of the day is guaranteed.
-                                </span><br/>
-                                <a href="">
+                                After the beautiful jungle scenery of the winding Hummingbird Highway and a short jungle walk, you get to spend approximately 2 ½ hours in the “underworld”. The limestone geology...</span><br/>
+                                <a href="/xunantunich-maya-ruins-and-cave-tubing-san-ignacio-town/">
                                     Book Now
                                 </a>
                             </div>
@@ -75,11 +73,10 @@ function Package() {
                         <StaticImage src={rapelling} quality={60} formats={["auto", "webp", "avif"]} />
                           </div>
                             <div className="package-content">
-                                <h1>Dreaming Giant</h1>
+                            <h1>Rio on Pools & <br /> Caracol</h1>
                                 <span className="desc">
-                                This is a very rewarding tour set into the canyoneering scenery of black granite rocks. The 1.5-hour hike to get to the falls presents a bit of a challenge so it is not a tour for everybody but the rewarding feeling at the end of the day is guaranteed.
-                                </span> <br/>
-                                <a href="">
+                                When will you visit Belize again? If ancient Maya civilization is something that has grabbed your attention, we encourage you to make up your mind, see and feel Caracol – you won’t regret it – and plunge into...</span> <br/>
+                                <a href="/caracol-and-rio-n-pools-western-belize/">
                                     Book Now
                                 </a>
                             </div>
@@ -90,11 +87,11 @@ function Package() {
                         <StaticImage src={kayak} quality={60} formats={["auto", "webp", "avif"]} />
                         </div>
                         <div className="package-content">
-                                <h1>Cave Kayaking</h1>
+                          <h1>Cave Tubing &<br /> Xunantunich</h1>
                                 <span className="desc">
-                                This is a very rewarding tour set into the canyoneering scenery of black granite rocks. The 1.5-hour hike to get to the falls presents a bit of a challenge so it is not a tour for everybody but the rewarding feeling at the end of the day is guaranteed.
+                                After the beautiful jungle scenery of the winding Hummingbird Highway and a short jungle walk, you get to spend approximately 2 ½ hours in the “underworld”. The limestone geology...
                                 </span><br/>
-                                <a href="">
+                                <a href="/xunantunich-maya-ruins-and-cave-tubing-san-ignacio-town/">
                                     Book Now
                                 </a>
                             </div>

@@ -57,7 +57,7 @@ function Tours() {
                    </a>
                    <span class="second-line">
                    We specialize in top-quality inland adventures that range from mellow sightseeing, cave tubing, CAVE KAYAKING, birding, jungle, and archaeological tours to high-adventure caving and river expeditions.<br/>
-                    <a href="">View All Tours</a>
+                    <a href="/all-tours/">View All Tours</a>
                    </span>
                 </div>
             </div>
