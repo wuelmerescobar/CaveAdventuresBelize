@@ -369,7 +369,10 @@
   }
 
   padding-top: 80px;
-
+ 
+  @media(min-width: 992px) and (max-width: 1199px){
+    padding-top: 189px;
+  }
   //margin-top: 80px!important;
   background-image: url("../../images/packages-new-bg.png");
   background-position: center;
@@ -384,7 +387,7 @@
    .row.mobile{
     display: none;
    }
-   @media(max-width: 767px){
+   @media(max-width: 991px){
     .row.mobile{
       display: block!important;
      }
@@ -410,6 +413,8 @@
   }  
 
     .row{
+      padding-left: 10px;
+      padding-right: 10px;
       .col-sm-8{
         .row{
           .col-sm-6{
@@ -662,7 +667,11 @@
 .reviews-main{
   @media(max-width: 575px){
     position: relative;
-    margin-top: 234%;
+    margin-top: 247%;
+  }
+  @media(min-width: 768px) and (max-width: 991px){
+    position: relative;
+    margin-top: 47%;
   }
 
   .reviews-content{
@@ -718,6 +727,46 @@
 
 //mobile responsiveness
 
+@media(min-width: 992px) and (max-width: 1530px){
+  .services .row .col-sm-3 {
+    min-height: 480px;
+    padding: 21px;
+}
+.services .row .col-sm-3 h1 {
+  color: #fff;
+  z-index: 9999;
+  font-family: Marcellus SC, serif;
+  margin-bottom: -14px;
+  font-size: 30px;
+}
+}
+
+@media(min-width: 992px) and (max-width: 1040px){
+  .packages-main .package-content .row .col-sm-8 .row .col-sm-6 {
+    margin: 7px;
+  }
+  .packages-main .package-content .row .col-sm-8 .row .col-sm-6 .package-content h1 {
+    font-size: 27px!important;
+    margin-bottom: 12px!important;
+}
+}
+@media (min-width: 768px) and (max-width: 991px){
+.packages-main .package-content .row .col-sm-8  {
+    flex: 0 0 100%;
+    max-width: 100%;
+    width: 100%;
+}
+.packages-main .package-content .row.mobile .col-sm-4{
+  flex: 0 0 100%;
+    max-width: 100%;
+    width: 100%;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.packages-main .package-content .row.mobile .col-sm-8 .row .col-sm-6 {
+  margin: 10px;
+}
+}
 
 @media(min-width: 1200px) and (max-width: 1400px){
   .packages-main .package-content .row .col-sm-8 .row .col-sm-6 .package-content {
@@ -745,17 +794,9 @@
 }
 }
 @media(min-width: 768px) and (max-width: 991px){
-  .packages-main .package-content .row .col-sm-8 .row .col-sm-6 .package-content {
-    position: absolute;
-    left: 0;
-    right: 0;
-    width: 100%;
-    top: 10%;
-    padding: 30px;
-    z-index: 10;
-}
+
 .packages-main .package-content .row .col-sm-8 .row .col-sm-6 .package-content h1{
-  font-size: 23px;
+  font-size: 31px;
   margin-bottom: 10px;
 }
 .packages-main .package-content .row .col-sm-8 .row .col-sm-6 {
@@ -767,7 +808,7 @@
   left: 0;
   right: 0;
   width: 100%;
-  top: 1%;
+  top: 14%;
   padding: 16px;
   z-index: 10;
 }
