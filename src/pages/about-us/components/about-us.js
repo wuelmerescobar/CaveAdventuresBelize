@@ -66,14 +66,7 @@ function About({data}) {
                  
                 ))}
 
-                <div className="team">
-                  <div className="row">
-                    <h1>Our Team</h1>
-                    <div className="col-sm-6">
-
-                    </div>
-                  </div>
-                </div>
+           
                 </div>
                 <a href="/contact-us">
 					Contact Us
