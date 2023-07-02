@@ -17,6 +17,7 @@ module.exports = {
   plugins: [
     `gatsby-plugin-image`,
     `gatsby-plugin-sass`,
+    `gatsby-plugin-sitemap`,
     {
       resolve: `gatsby-source-filesystem`,
       options: {
@@ -33,6 +34,15 @@ module.exports = {
     },
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sharp`,
+    {                             
+      resolve: `gatsby-plugin-google-gtag`,
+      options: {
+          trackingIds: ['G-Q8C3K25V2Q'],
+          pluginConfig: {
+            head: true
+          },
+        },
+      },
     {
       resolve: `gatsby-plugin-google-fonts`,
       options: {

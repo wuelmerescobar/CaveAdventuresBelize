@@ -18,7 +18,7 @@ const Header = ({ siteTitle }) => (
       <div className="col-sm-6">
       <div className="contact-block">
 
-          <a href="tel:635-8683" id="cell">
+          <a href="mailto:info@upsidedowntours.com" id="cell">
           <i class="fa fa-envelope" aria-hidden="true"></i>
           <span> info@upsidedowntours.com</span>
           </a>
@@ -37,7 +37,7 @@ const Header = ({ siteTitle }) => (
       </a>
     </li>
     <li>
-      <a href="" target="_blank">
+      <a href="https://www.instagram.com/upsidedowntoursbz/" target="_blank">
       <FaInstagram/>
       </a>
     </li>

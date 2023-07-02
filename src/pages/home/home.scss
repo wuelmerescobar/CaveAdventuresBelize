@@ -13,8 +13,10 @@
   .row{
     margin: 0;
     position: relative;
+    padding-left: 10px;
+    padding-right: 10px;
     #border-hero-top{
-      left: -35px;
+      left: -25px;
       width: auto;
       top: -25px;
       position: absolute;
@@ -30,7 +32,7 @@
       }
     }
     #border-hero-bottom{
-      right: -35px;
+      right: -25px;
       width: auto;
       bottom: -25px;
       position: absolute;
@@ -895,6 +897,40 @@
 
       font-size: 22px;
     }
+}
+
+@media(min-width: 768px) and (max-width: 991px){
+  .tours .row .col-sm-3 {
+    -webkit-box-flex: 0;
+   -ms-flex: 0 0 100%!important;
+   flex: 0 0 100%!important;
+   max-width: 100%!important;
+  }
+  .tours .row .col-sm-9 {
+    -webkit-box-flex: 0;
+    -ms-flex: 0 0 100%!important;
+    flex: 0 0 100%!important;
+    max-width: 100%!important;
+  }
+
+}
+
+@media(min-width: 992px) and (max-width: 1199px){
+  .tours .row .col-sm-3 .tours-icon span.second-line {
+    color: #fff;
+    font-size: 17px;
+    font-family: "Belleza", sans-serif;
+    display: block;
+    margin-top: -23px;
+}
+.tours .row .col-sm-3 .tours-icon a {
+  text-decoration: none;
+  font-family: "Qwitcher Grypen", cursive;
+  font-size: 34px;
+}
+.tours .carousel-control-prev {
+  left: -85px;
+}
 }
 
 

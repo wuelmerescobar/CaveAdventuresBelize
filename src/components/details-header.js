@@ -29,7 +29,7 @@ const Header = ({ siteTitle }) => (
       </a>
     </li>
     <li>
-      <a href="" target="_blank">
+      <a href="https://www.instagram.com/upsidedowntoursbz/" target="_blank">
       <FaInstagram/>
       </a>
     </li>

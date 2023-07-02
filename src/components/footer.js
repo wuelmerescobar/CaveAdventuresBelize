@@ -25,7 +25,7 @@ function Footer() {
                                 <li>
                                     <p id="social-main">Stay Connected: </p>
                                     <a href="" target="_blank"><FaFacebookF /></a>
-                                    <a href="" target="_blank"><FaInstagram /></a>
+                                    <a href="https://www.instagram.com/upsidedowntoursbz/" target="_blank"><FaInstagram /></a>
                                  
                                 </li>
                             
