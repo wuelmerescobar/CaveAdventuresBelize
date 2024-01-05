@@ -53,10 +53,11 @@ function Tours() {
             <div className="col-sm-3">
                 <div className="tours-icon">
                     <a href="">
-                       Welcome To <br/>Upside Down Tours! <br/><br/>
+                       Welcome To Belize<br/>Upside Down Tours! <br/><br/>
                    </a>
                    <span class="second-line">
-                   We specialize in top-quality inland adventures that range from mellow sightseeing, cave tubing, CAVE KAYAKING, birding, jungle, and archaeological tours to high-adventure caving and river expeditions.<br/>
+Welcome to “The Jewel”, 
+welcome to Belize and venture outside with us. Let us together open this new window to adventure, through mellow and comfortable days and through high adventure tourism where risk and danger are properly measured and managed to show you the best of Belize.<br/>
                     <a href="/all-tours/">View All Tours</a>
                    </span>
                 </div>
