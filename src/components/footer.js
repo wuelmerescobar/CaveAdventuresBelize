@@ -63,7 +63,7 @@ function Footer() {
         </div>
         </div>
         <div className="footer-copyright">
-            <p>Copyright © {new Date().getFullYear()} Upside Down Tours. All Rights Reserved. Belize.</p>
+            <p>Copyright © {new Date().getFullYear()} Upside Down Tours. All Rights Reserved. Belize.<a href="" target="_blank"> [ Powered by Belbyte Designs ]</a></p>
         </div>
        
 	</div>

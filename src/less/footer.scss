@@ -136,6 +136,13 @@
             font-size: 12px;
             max-width: 100%;
         }
+        a{
+            text-decoration: unset;
+            color: #5bc5ec;
+            &:hover{
+                color: #fff;
+            }
+        }
 
 
     }
