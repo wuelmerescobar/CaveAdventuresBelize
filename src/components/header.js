@@ -32,7 +32,7 @@ const Header = ({ siteTitle }) => (
       <div className="col-sm-6 social">
 <ul className="social">
     <li>
-      <a href="" target="_blank">
+      <a href="https://www.facebook.com/profile.php?id=100092220665142" target="_blank">
           <FaFacebookF/>
       </a>
     </li>

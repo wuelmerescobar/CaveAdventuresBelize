@@ -24,7 +24,7 @@ const Header = ({ siteTitle }) => (
 </div>
 <ul className="social">
     <li>
-      <a href="" target="_blank">
+      <a href="https://www.facebook.com/profile.php?id=100092220665142" target="_blank">
           <FaFacebookF/>
       </a>
     </li>
