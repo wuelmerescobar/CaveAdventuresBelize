@@ -18,7 +18,7 @@ import Reviews from "./home/components/reviews"
 
 const IndexPage = () => (
   <Layout>
-    <div class="elfsight-app-794c5213-3423-4ade-b916-011cfa7aef72" data-elfsight-app-lazy></div>
+
     <Seo title="Home | Upsidedown Tours" />
     <Hero/>
     <Tours/>
