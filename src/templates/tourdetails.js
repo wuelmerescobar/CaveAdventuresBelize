@@ -130,6 +130,19 @@ const SingleListing = ({data, index}) => {
                         <div dangerouslySetInnerHTML={{ __html: single.tourDescription.html }} />
                     </div>
                 )}
+                     {single.tourVideo  && (
+                            <div className="featured-video" id="box">
+                                <iframe
+                                    width="100%"
+                                    height="300px"
+                                    src={single.tourVideo}
+                                    title="Featured Video"
+                                    frameborder="0"
+                                    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen>
+                                </iframe>
+                            </div>
+                              )}
            
                 {single.tourDuration && (
                     <div className="features" id="box">
