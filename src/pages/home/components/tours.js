@@ -160,7 +160,7 @@ welcome to Belize and venture outside with us. Let us together open this new win
                                     
                                     </div>
                                 </div>
-                                 :
+                                 :             
                                   <></>
                                  }
                                  </div>
