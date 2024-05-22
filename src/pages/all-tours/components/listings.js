@@ -1,7 +1,7 @@
 import * as React from "react"
 import { graphql, Link, StaticQuery } from "gatsby"
 import { navigate } from "gatsby"
-import { GatsbyImage } from "gatsby-plugin-image"
+import { GatsbyImage, getImage } from "gatsby-plugin-image"
 
 
 
@@ -66,7 +66,7 @@ function ToursList({data}) {
                       imageAltText
                       
                       galleryImage {
-                        gatsbyImageData(placeholder: BLURRED, quality: 60)
+                        gatsbyImageData(quality: 60)
                       }
                     }
                   }
@@ -74,8 +74,7 @@ function ToursList({data}) {
               }
           }
         `}
-
-
+    
     render={data => (   
             <div className="hotel-listings">
                <div class="back-main">

@@ -46,7 +46,7 @@ query TourDetailsQuery($slug: String!)  {
           imageAltText
           
           galleryImage {
-            gatsbyImageData(placeholder: BLURRED, quality: 60)
+            gatsbyImageData( quality: 60)
             url
           }
         }
@@ -55,7 +55,7 @@ query TourDetailsQuery($slug: String!)  {
           imageAltText
          
           galleryImage {
-            gatsbyImageData(placeholder: BLURRED, quality: 60)
+            gatsbyImageData( quality: 60)
             url
           }
         }

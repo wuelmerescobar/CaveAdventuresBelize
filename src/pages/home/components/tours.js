@@ -31,7 +31,7 @@ function Tours() {
                       imageAltText
                       
                       galleryImage {
-                        gatsbyImageData(placeholder: BLURRED, quality: 60)
+                        gatsbyImageData( quality: 60)
                       }
                     }
                   }
