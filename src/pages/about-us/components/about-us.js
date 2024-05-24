@@ -32,7 +32,7 @@ function About({data}) {
                       text
                     }
                   }
-                }
+                }                 
               }
           }
         `}
