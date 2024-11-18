@@ -8,11 +8,24 @@ import { StaticImage } from "gatsby-plugin-image"
 function Hero() {
 	return (
         
-        <div class="main-content">
-
-            <div class="elfsight-app-03ad4ee9-c624-4188-9794-72f5e479910e"></div>
-            
-         </div>
+        <div class="hero-main">
+        <div className='hero-absolute'>
+          <div className='absolute-cont'>
+             
+              <h1>Experience The 7 Mile Cave Kayaking The Caves Branch River of Caves!</h1>
+              <div className='row'>
+                 <div className='col-sm-12'>
+                  <a title="" href="/experience-the-7-mile-cave-kayaking-in-belize-with-upsidedown-tours/">
+                    Book Now
+              
+                  </a>
+                 </div>
+             
+              </div>
+          </div>
+        </div>
+      
+    </div>
 
     );
 }
