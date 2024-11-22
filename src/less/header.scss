@@ -142,7 +142,9 @@ padding-bottom: 0px;
     @media(max-width: 991px){
         background-color: #00111E;
         padding-left: 10px;
-    padding-right: 10px;
+        padding-right: 10px;
+        z-index: 999;
+    position: relative;
         .navbar-light .navbar-toggler {
             color: #e5b81c;
             border-color: #e5b81c;

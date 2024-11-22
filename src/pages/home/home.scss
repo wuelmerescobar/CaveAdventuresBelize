@@ -33,7 +33,7 @@
 
       .absolute-cont{
           position: absolute;
-          top: 50%;
+          top: 40%;
           width: 100%;
           //height: 100%;
           left: 0;
@@ -64,13 +64,15 @@
               font-family: Marcellus SC, serif;
               font-style: normal;
               font-weight: 600;
-              padding-bottom: 40px;
+              padding-bottom: 10px;
               font-size: 50px;
               letter-spacing: 1.5px;
               text-transform: uppercase;
-              @media(max-width: 767px){
-                  font-size: 40px!important;
-                  padding-bottom: 10px;
+              margin-bottom: 0px;
+              @media(max-width: 991px){
+                  font-size: 35px!important;
+                  padding-bottom: 0px;
+                  margin-bottom: 0px;
               }
           }
           .row{
