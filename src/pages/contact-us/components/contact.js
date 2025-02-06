@@ -33,7 +33,7 @@ function Contact({data}) {
 
 
     render={data => (   
-            <div className="about">
+            <div className="about" style={{ backgroundColor: "#041c2c" }}>
          
                 <div className="header">
                 {data.allGraphCmsPageContactUs.edges.map(({ node: about }) => (
@@ -53,7 +53,7 @@ function Contact({data}) {
 
                 </div>
                 <div className="info-main">
-                <div class="elfsight-app-b6fb1f22-8dcd-4251-90dc-4f61508e8e1e"></div>
+                <div class="elfsight-app-21b95e83-3af8-4d4f-8165-78d8e5478558"></div>
                 </div>
             
 
